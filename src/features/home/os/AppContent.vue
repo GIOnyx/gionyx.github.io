@@ -35,7 +35,7 @@ const linkLabel = (url: string) => {
 
     <dl class="facts">
       <div><dt>Studying</dt><dd>{{ profile.education }}</dd></div>
-      <div><dt>Latest role</dt><dd>Lead Dev Intern</dd></div>
+      <div><dt>Latest role</dt><dd>IT Intern, Full-Stack Development</dd></div>
       <div><dt>Scholarship</dt><dd>{{ profile.scholar }}</dd></div>
     </dl>
 
@@ -49,9 +49,9 @@ const linkLabel = (url: string) => {
         developer teams.
       </p>
       <p>
-        Most recently I was <strong>Full-Stack Developer Intern (Lead Developer)</strong> at <strong>The Umonics Method</strong>, where I
-        led 5 production releases (v3.5.0–v3.10.0) of the Umonics Integrated System across Vercel and Render and mentored 3 incoming
-        developer interns.
+        Most recently I was an <strong>IT Intern in full-stack development</strong> at
+        <strong>Knowles Training Institute (The Umonics Method)</strong>. I acted as lead developer for 5 production releases of the
+        Umonics Integrated System and mentored 3 incoming developer interns.
       </p>
       <p>
         I care about streamlining operational workflows, and I use modern AI engineering tools (Antigravity, Gemini, Claude, GitHub

@@ -21,7 +21,7 @@ export const profile = {
   name: "Gregory Ivan Onyx Badinas",
   fullName: "Gregory Ivan Onyx M. Badinas",
   role: "Full-Stack Software Engineer, AI & Workflow Automation",
-  currentRole: "Lead Dev Intern at The Umonics Method",
+  currentRole: "IT Intern at Knowles Training Institute",
   education: "BSIT, CIT-University",
   scholar: "DOST-SEI RA 7687",
   // Hosted on Google Drive so it can be updated without a redeploy; this is the direct-download link.
@@ -29,9 +29,9 @@ export const profile = {
 };
 
 export const experience = {
-  company: "The Umonics Method",
-  role: "Full-Stack Developer Intern (Lead Developer)",
-  kind: "Internship, Lead Developer",
+  company: "Knowles Training Institute (The Umonics Method)",
+  role: "IT Intern, Full-Stack Development",
+  kind: "Internship",
   dates: "Jul 2026 – Oct 2026",
   project: "Umonics Integrated System",
   projectNote: "HR & Intern Management Platform",
@@ -50,7 +50,7 @@ export const experience = {
     },
     {
       title: "Release Ownership & Mentorship",
-      body: "Led 5 production releases (v3.5.0–v3.10.0) on Vercel and Render, delivering 50+ tracked features and fixes while onboarding, mentoring, and reviewing pull requests for 3 incoming developer interns.",
+      body: "Acted as lead developer for 5 production releases on Vercel and Render, delivering 50+ tracked features and fixes while onboarding, mentoring, and reviewing pull requests for 3 incoming developer interns.",
     },
   ],
   stack: ["React", "Node.js", "Express", "MongoDB", "Socket.IO", "PWA", "Tailwind CSS", "Recharts", "Vercel", "Render"],
@@ -73,7 +73,7 @@ export const projects: Project[] = [
   {
     slug: "umonics",
     name: "Umonics Integrated System",
-    kind: "Internship, The Umonics Method",
+    kind: "Internship, Knowles Training Institute (The Umonics Method)",
     summary:
       "HR & Intern Management Platform with automated offboarding pipelines (3-stage ICF, COC PDF generation, LOC, Evaluations), real-time Socket.IO sync, PWA Web Push notifications, Recharts analytics, and query-level MongoDB scoping across 5 production releases.",
     stack: experience.stack,
