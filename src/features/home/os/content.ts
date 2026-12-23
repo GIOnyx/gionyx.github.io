@@ -24,8 +24,8 @@ export const profile = {
   currentRole: "IT Intern at Knowles Training Institute",
   education: "BSIT, CIT-University",
   scholar: "DOST-SEI RA 7687",
-  // Hosted on Google Drive so it can be updated without a redeploy; this is the direct-download link.
-  resume: "https://drive.google.com/uc?export=download&id=1FgdkTex6Y0w71JA0R_kv-0tZZEy7WCyy",
+  // Served from public/; replace that file and redeploy to update it.
+  resume: "/Gregory_Ivan_Onyx_Badinas_Resume.pdf",
 };
 
 export const experience = {
